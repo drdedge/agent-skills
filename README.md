@@ -9,6 +9,10 @@ Agent skills I have written for Claude Code: plain folders of instructions, refe
 | [road-defect-analysis](skills/road-defect-analysis/) | Runs a survey over a folder of road photos: lists frames, has each assessed, groups repeat sightings and drafts FixMyStreet reports for a person to review. | Works on photos. Video input and submission are not included. |
 | [road-frame-analysis](skills/road-frame-analysis/) | Assesses one road photo for potholes and surface damage and writes a validated JSON finding with a severity grade. | Works |
 | [road-defect-consolidation](skills/road-defect-consolidation/) | Decides whether consecutive flagged frames show one defect or several, so each is reported once. | Works |
+| [professional-writing-styles](skills/professional-writing-styles/) | Drafts, restyles and humanises professional finance writing (investor letters, DDQ answers, decision papers, procedures, emails) for its reader, without inventing facts. | Works |
+| [linkedin-feed-writing](skills/linkedin-feed-writing/) | Drafts and edits LinkedIn posts from your own ideas and evidence, with calibrated claims and clear attribution. Never publishes. | Works |
+
+The two writing skills work alone; installed together, the LinkedIn skill also uses the professional writing skill's house style and public-content checks.
 
 The three road-defect skills are designed to be installed together. The write-up is at [dave-edgeley.uk](https://dave-edgeley.uk/#projects/potholes). Photo assessment and report preparation are implemented. Dashcam video and submission through FixMyStreet are planned. Nothing is submitted automatically: the output is a shortlist of drafts for a person to check.
 

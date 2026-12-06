@@ -9,7 +9,7 @@ Structural checks for every skill in skills/:
 - `name` matches the folder name and uses lowercase letters, digits and hyphens;
 - the description is present and under 1024 characters;
 - every relative Markdown link and every `scripts/` or `references/` path
-  mentioned in a skill's Markdown files exists inside that skill;
+  mentioned in a skill's Markdown files (other than its CHANGELOG) exists;
 - every "<name> skill" mentioned refers to a skill in this repository.
 
 Frontmatter is parsed with a small built-in reader so the check needs only
@@ -73,6 +73,8 @@ class SkillStructureTest(unittest.TestCase):
     def test_local_references_exist(self):
         for folder in skill_dirs():
             for md in folder.rglob("*.md"):
+                if md.name == "CHANGELOG.md":
+                    continue  # history may name files that have since been removed
                 text = md.read_text(encoding="utf-8")
                 targets = set(LINK.findall(text)) | set(LOCAL_PATH.findall(text))
                 for target in targets:

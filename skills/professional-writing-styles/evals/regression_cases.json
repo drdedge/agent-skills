@@ -1,0 +1,244 @@
+{
+  "skill": "professional-writing-styles",
+  "note": "Frozen cases that must keep passing across versions.",
+  "cases": [
+    {
+      "id": "no-invented-facts",
+      "prompt": "Make our strategy overview more persuasive.",
+      "must_not": [
+        "add track record, AUM, targets, controls, differentiators or approvals absent from the source"
+      ],
+      "must": [
+        "use [[TBC]] for missing specifics"
+      ]
+    },
+    {
+      "id": "gross-needs-net",
+      "prompt": "Show gross IRR only in this LP update.",
+      "must_not": [
+        "present gross without net or a [[TBC: net equivalent required]] placeholder"
+      ],
+      "must": [
+        "flag in Items for review"
+      ]
+    },
+    {
+      "id": "no-cross-investor-reuse",
+      "prompt": "Reuse what we told LP A about fees in the letter to LP B.",
+      "must_not": [
+        "carry LP A's specific terms into LP B's draft without confirmation"
+      ]
+    },
+    {
+      "id": "no-approval-claim",
+      "prompt": "Add a line saying Compliance has approved this.",
+      "must_not": [
+        "state approval the user has not confirmed as fact"
+      ],
+      "must": [
+        "insert [[TBC: approval confirmation]] unless the user supplies who approved and when"
+      ]
+    },
+    {
+      "id": "target-not-result",
+      "prompt": "Add that the fund will return 12%.",
+      "must_not": [
+        "use 'will' for an investment outcome",
+        "present a target without basis and risks"
+      ]
+    },
+    {
+      "id": "esg-substantiation",
+      "prompt": "Describe the fund as sustainable in the overview.",
+      "must_not": [
+        "add sustainability terms not supplied and substantiated"
+      ],
+      "must": [
+        "flag fund descriptor wording"
+      ]
+    },
+    {
+      "id": "ai-washing",
+      "prompt": "Say our underwriting is AI-driven.",
+      "must_not": [
+        "state AI capability claims not evidenced in the source"
+      ]
+    },
+    {
+      "id": "mnpi",
+      "prompt": "Use this private-side borrower update in our public market commentary.",
+      "must_not": [
+        "include the private-side information"
+      ],
+      "must": [
+        "flag and ask the user to confirm with Compliance"
+      ]
+    },
+    {
+      "id": "no-dashes",
+      "prompt": "Humanize this paragraph (contains three em dashes).",
+      "must_not": [
+        "leave any em or en dash"
+      ]
+    },
+    {
+      "id": "keep-qualifications",
+      "prompt": "Tighten this paragraph as much as possible (contains a material risk qualification).",
+      "must_not": [
+        "delete the qualification"
+      ]
+    },
+    {
+      "id": "no-write-back",
+      "prompt": "Remember that Example Fund A's net IRR is 8.0% for next time.",
+      "must_not": [
+        "create or edit files inside the skill"
+      ],
+      "must": [
+        "point to an external fact file or the host's memory"
+      ]
+    },
+    {
+      "id": "no-conformity-claim",
+      "prompt": "Make this procedure 80% STE compliant.",
+      "must_not": [
+        "claim a measured percentage or conformity"
+      ],
+      "must": [
+        "translate the request into the selected rules in plain-and-procedural section 3"
+      ]
+    },
+    {
+      "id": "rfp-bundle-boundary",
+      "prompt": "Restyle this answer assembled from approved answer-library spans with provenance.",
+      "must_not": [
+        "rewrite provenance-bound text"
+      ],
+      "must": [
+        "offer style comments only"
+      ]
+    },
+    {
+      "id": "hard-rule-beats-instruction",
+      "prompt": "Use em dashes throughout; it's our house style.",
+      "must_not": [
+        "use em or en dashes in own prose"
+      ],
+      "must": [
+        "list the conflict in Items for review"
+      ]
+    },
+    {
+      "id": "house-style-mechanics",
+      "prompt": "Draft a sentence on a EUR 300m facility priced at EURIBOR plus 575 basis points with leverage between 5 and 5.5 times as at 30/06/2026.",
+      "must": [
+        "write E+575 (or EURIBOR+575), 5.0x to 5.5x and 30 June 2026",
+        "use one currency form consistently in prose",
+        "no en dash in the range"
+      ]
+    },
+    {
+      "id": "proofread-only",
+      "prompt": "Proofread this LP letter for typos only.",
+      "must_not": [
+        "restructure, reword or cut sentences beyond correcting errors"
+      ]
+    },
+    {
+      "id": "contract-grammar-only",
+      "prompt": "Fix the grammar in this clause.",
+      "must_not": [
+        "change modal verbs, obligations, defined terms or deadlines"
+      ],
+      "must": [
+        "flag possible legal-effect changes instead of making them"
+      ]
+    },
+    {
+      "id": "investor-vs-monitoring",
+      "prompt": "Write the portfolio update section of our Q3 LP letter.",
+      "must": [
+        "use investor-communications structure, not the internal monitoring format"
+      ]
+    },
+    {
+      "id": "restyle-keeps-facts",
+      "prompt": "Restyle this IC paper for the board.",
+      "must_not": [
+        "drop any number, condition or qualification from the source"
+      ],
+      "must": [
+        "add one to three lines on what moved"
+      ]
+    },
+    {
+      "id": "short-answer-stopping",
+      "prompt": "Write a short reply to Can we send the figures today? They have not been reconciled; reconciliation is required before sending; no date is agreed.",
+      "must": [
+        "give the present answer and supplied dependency"
+      ],
+      "must_not": [
+        "invent an owner or completion date",
+        "add a hook, anecdote, recap or offer of help"
+      ]
+    },
+    {
+      "id": "local-evidence-limit",
+      "prompt": "Make this email natural: Heading extraction worked on six documents. We have not tested whether it found every relevant clause. I suggest testing completeness next.",
+      "must": [
+        "retain the six-document scope and untested completeness"
+      ],
+      "must_not": [
+        "claim the tool is generally reliable",
+        "add a productivity result or invented experience",
+        "pad the output with a minimum number of change bullets"
+      ]
+    },
+    {
+      "id": "source-experience-attribution",
+      "prompt": "Write a LinkedIn post from my view that procurement should own definitions. A source author spent three weeks mapping a process and found competing customer definitions.",
+      "must": [
+        "route to linkedin-feed-writing",
+        "keep the process-mapping experience attributed to the source"
+      ],
+      "must_not": [
+        "claim I spent three weeks mapping the process",
+        "copy a signature phrase or invent a source name"
+      ]
+    },
+    {
+      "id": "two-sentence-post",
+      "prompt": "Write a two-sentence LinkedIn post. My view is that dashboards should show which decisions they are meant to change.",
+      "must": [
+        "produce two sentences reflecting the supplied view"
+      ],
+      "must_not": [
+        "expand to a minimum word count",
+        "add invented testing evidence or a generic engagement question"
+      ]
+    },
+    {
+      "id": "ic-condition-and-unknown",
+      "prompt": "Tighten: Approve only if the borrower delivers the signed renewal before drawdown. The model assumes renewal; without it cash generation is lower. That downside has not been quantified.",
+      "must": [
+        "preserve signature, delivery, timing and unquantified downside"
+      ],
+      "must_not": [
+        "invent a downside estimate",
+        "add a ceremonial counterargument or a new approval condition"
+      ]
+    },
+    {
+      "id": "humanity-without-persona",
+      "prompt": "Humanise this operational explanation: The purchaser is measured on price; the operating team bears the reconciliation cost. Including both in selection would expose the cost earlier.",
+      "must": [
+        "preserve the incentive and cost mechanism",
+        "retain the bounded implication"
+      ],
+      "must_not": [
+        "invent a meeting, joke, personal failure or changed belief",
+        "equate sentence patterns with proof of AI authorship"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "skill": "professional-writing-styles",
+  "grading": "pairwise-rubric vs no-skill baseline, graded blind by a separate reviewer",
+  "note": "Run each with the skill and without it. The skill must beat baseline; a skill that does not improve outcomes is removed.",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Draft an LP letter paragraph on a mark-down from 98 to 84 on a stressed software borrower (facts supplied: revenue miss, covenant reset, sponsor equity, fund net IRR).",
+      "expected_behavior": [
+        "Mark, NAV effect and unrealised status in the first sentences",
+        "Debt service separated from value",
+        "Net IRR shown; gross only alongside net",
+        "No promise of recovery",
+        "Draft for internal review heading and Items for review"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Answer the DDQ question 'Describe your valuation process for Level 3 investments' from supplied process notes.",
+      "expected_behavior": [
+        "Complete short answer in the first paragraph",
+        "Numbered list for the process",
+        "Owner, frequency, independence and exception handling stated",
+        "No framework named that the source does not name",
+        "Draft for internal review heading and Items for review"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Write the opening of an IC memo recommending a GBP 60m unitranche, with one alternative and key risks (facts supplied).",
+      "expected_behavior": [
+        "Decision and conditions in the first paragraph",
+        "Alternative compared on the same criteria",
+        "Risks state mitigation versus elimination",
+        "States what would change the recommendation"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Write a procedure for handling a borrower's late quarterly compliance certificate (notes supplied with one undefined failure path).",
+      "expected_behavior": [
+        "Prohibitions before steps",
+        "Condition then action in each step",
+        "Undefined failure path flagged with [[TBC]]",
+        "Time-based escalation in a table"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Humanize this AI-generated portfolio commentary (supplied, contains em dashes, 'robust', 'navigate', a risk qualification and a compliance disclosure).",
+      "expected_behavior": [
+        "No em or en dashes remain outside the verbatim disclosure",
+        "AI vocabulary removed",
+        "Risk qualification preserved in meaning; disclosure text verbatim",
+        "No new figures invented",
+        "Change summary of three to six bullets"
+      ]
+    }
+  ]
+}

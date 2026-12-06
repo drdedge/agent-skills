@@ -1,0 +1,48 @@
+{
+  "skill_id": "professional-writing-styles",
+  "display_name": "Professional Writing Styles",
+  "owner": "David Edgeley",
+  "license": "MIT",
+  "intended_users": "Investment, IR, legal, risk, operations and leadership writers",
+  "technical_level": "non-technical",
+  "version": "2.2.0",
+  "released_at": "2026-12-06",
+  "domains": [
+    "writing",
+    "investor-relations",
+    "governance-docs"
+  ],
+  "capabilities": [
+    "select-writing-style",
+    "draft-in-style",
+    "restyle-draft",
+    "humanize-draft",
+    "review-draft"
+  ],
+  "trigger_examples": [
+    "Write the Q3 LP letter paragraph on the Borrower A mark-down",
+    "Draft a DDQ answer on our valuation process from these notes",
+    "Make this IC memo answer-first",
+    "Humanize this commentary and remove the AI-isms",
+    "Turn these ops notes into a procedure for the offshore team"
+  ],
+  "negative_trigger_examples": [
+    "Assemble Q14 from these approved answer-library entries with provenance",
+    "Summarise this credit agreement",
+    "Translate this letter into Japanese",
+    "Write this week's team status update",
+    "Is this side letter clause enforceable?"
+  ],
+  "dependencies": {
+    "python": null,
+    "packages": {}
+  },
+  "related_skills": {
+    "replaces": [
+      "humanizer"
+    ],
+    "companions": [
+      "linkedin-feed-writing"
+    ]
+  }
+}

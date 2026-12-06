@@ -1,0 +1,27 @@
+{
+  "skill": "professional-writing-styles",
+  "note": "Trigger reliability examples. Negatives are deliberately close calls.",
+  "should_trigger": [
+    "Write the Q3 LP letter paragraph explaining the Borrower A mark-down; facts attached",
+    "Draft a DDQ answer on our valuation process from these notes",
+    "Make this IC memo answer-first, Minto style",
+    "Rewrite this market note as an Economist-style article",
+    "Humanize this portfolio commentary",
+    "Make this sound less like AI",
+    "Tighten this email to the sponsor",
+    "Explain this indemnity clause to the client in plain English",
+    "Give me the storyline for an external fundraising deck",
+    "Turn these ops notes into a step-by-step procedure for the offshore team",
+    "Write the watchlist update for Borrower B from the Q2 compliance certificate",
+    "Fix the grammar in this clause without changing its effect"
+  ],
+  "should_not_trigger": [
+    "Assemble Q14 from these three approved answer-library records and mark model-added words",
+    "Summarise this 40-page credit agreement",
+    "Translate this LP letter into Japanese",
+    "Write this week's team status update for leadership",
+    "Is this side letter clause legally enforceable?",
+    "Write a Python script to export usage logs",
+    "Build this as a PowerPoint file from the storyline we agreed"
+  ]
+}
