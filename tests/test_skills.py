@@ -28,6 +28,7 @@ SKILLS_DIR = REPO / "skills"
 
 LINK = re.compile(r"\]\(([^)#\s]+)(?:#[^)]*)?\)")
 LOCAL_PATH = re.compile(r"(?<![\w/.-])((?:scripts|references|assets|agents|evals|templates|examples)/[\w./-]+\.\w+)")
+CODE = re.compile(r"```.*?```|`[^`\n]*`", re.S)
 SKILL_MENTION = re.compile(r"\b([a-z0-9]+(?:-[a-z0-9]+)+) skill\b")
 
 
@@ -76,7 +77,8 @@ class SkillStructureTest(unittest.TestCase):
                 if md.name == "CHANGELOG.md":
                     continue  # history may name files that have since been removed
                 text = md.read_text(encoding="utf-8")
-                targets = set(LINK.findall(text)) | set(LOCAL_PATH.findall(text))
+                prose = CODE.sub("", text)  # links inside code are templates, not references
+                targets = set(LINK.findall(prose)) | set(LOCAL_PATH.findall(text))
                 for target in targets:
                     if "://" in target or target.startswith("mailto:") or "<" in target:
                         continue

@@ -1,0 +1,2 @@
+# Confidential terms for the public-safety scan. One per line.
+Tidewater

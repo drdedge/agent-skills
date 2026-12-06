@@ -1,0 +1,22 @@
+# Alex Example
+
+> Alex Example runs batch data pipelines and modelling standards for a retail data team, working in Python, SQL, dbt and Airflow.
+
+Senior Data Engineer at Contoso Retail.
+
+## CV
+
+- [CV](https://alex.example.com/cv.md): full CV as one Markdown page
+
+## Projects
+
+- [Open bus-times loader](https://alex.example.com/#projects/bus-times): a small open-source Python tool that loads published bus timetables into DuckDB so they can be queried with SQL.
+
+## Profiles
+
+- [Profile](https://profiles.example.com/alex-example)
+- [Code](https://code.example.org/alex-example)
+
+## Optional
+
+- [Website](https://alex.example.com)
