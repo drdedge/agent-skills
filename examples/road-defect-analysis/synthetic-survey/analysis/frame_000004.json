@@ -1,0 +1,13 @@
+{
+  "reportable": true,
+  "category": "Potholes",
+  "severity": "S2",
+  "severity_label": "Serious",
+  "short_desc": "Pothole with loose edges beside the bonnet",
+  "explanation": "Same-sized pothole visible at close range just ahead of the bonnet in the nearside wheel track. Ragged edges and loose stones visible. Estimated 30 to 40 mm deep. A driver would need to steer around it.",
+  "defect_types": [
+    "pothole"
+  ],
+  "confidence": "high",
+  "notes": ""
+}

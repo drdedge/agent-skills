@@ -1,0 +1,34 @@
+{
+  "consolidated_issues": [
+    {
+      "issue_type": "single_continuous",
+      "category": "Potholes",
+      "severity": "S2",
+      "severity_label": "Serious",
+      "severity_overridden": false,
+      "severity_override_reason": null,
+      "short_desc": "Large pothole in the nearside wheel track",
+      "explanation": "One pothole roughly 40 cm across in the nearside wheel track, seen in three frames as the vehicle approaches and passes it. The first frame graded it lower because it was distant. Ragged edges and loose aggregate suggest it is getting worse. Estimated 30 to 40 mm deep. A driver would move position to avoid it.",
+      "defect_types": [
+        "pothole"
+      ],
+      "representative_frames": [
+        "frame_000003.png"
+      ],
+      "all_frames": [
+        "frame_000002.png",
+        "frame_000003.png",
+        "frame_000004.png"
+      ],
+      "gps_start": {
+        "lat": 54.5005,
+        "lon": 2.1001
+      },
+      "gps_end": {
+        "lat": 54.501,
+        "lon": 2.1002
+      },
+      "approximate_length_metres": null
+    }
+  ]
+}

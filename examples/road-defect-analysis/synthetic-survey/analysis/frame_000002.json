@@ -1,0 +1,13 @@
+{
+  "reportable": true,
+  "category": "Potholes",
+  "severity": "S3",
+  "severity_label": "Moderate",
+  "short_desc": "Dark depression ahead in the nearside lane",
+  "explanation": "Dark irregular patch about 20 m ahead in the nearside wheel track, consistent with a shallow pothole. Distance makes depth hard to judge. Appears to be a single discrete defect. A driver would notice it but may not need to move.",
+  "defect_types": [
+    "pothole"
+  ],
+  "confidence": "medium",
+  "notes": "Defect is distant; grade may rise on closer frames"
+}

@@ -1,0 +1,11 @@
+{
+  "reportable": false,
+  "category": null,
+  "severity": null,
+  "severity_label": null,
+  "short_desc": null,
+  "explanation": null,
+  "defect_types": [],
+  "confidence": "high",
+  "notes": "Frame unusable - image too blurry to assess road surface"
+}

@@ -1,0 +1,13 @@
+{
+  "reportable": true,
+  "category": "Potholes",
+  "severity": "S2",
+  "severity_label": "Serious",
+  "short_desc": "Large pothole in the nearside wheel track",
+  "explanation": "Pothole roughly 40 cm across in the nearside wheel track with broken, ragged edges and loose aggregate around it. Estimated 30 to 40 mm deep. Single discrete defect that looks to be getting worse. A driver would move position to avoid it.",
+  "defect_types": [
+    "pothole"
+  ],
+  "confidence": "high",
+  "notes": ""
+}

@@ -1,0 +1,13 @@
+{
+  "reportable": true,
+  "category": "Roads/highways",
+  "severity": "S3",
+  "severity_label": "Moderate",
+  "short_desc": "Road edge breaking away on the nearside",
+  "explanation": "Nearside edge of the carriageway breaking away over roughly 5 m, with the surface crumbling into the verge. Not yet affecting the wheel track. Stable-looking but likely to worsen. Cyclists would need to move out from the edge.",
+  "defect_types": [
+    "edge_deterioration"
+  ],
+  "confidence": "high",
+  "notes": ""
+}

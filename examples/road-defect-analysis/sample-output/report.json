@@ -1,0 +1,64 @@
+{
+  "survey_metadata": {
+    "generated_at": "2026-12-06T11:34:31+00:00",
+    "frames_in_manifest": 8,
+    "frames_flagged": 4,
+    "frames_missing_findings": 0,
+    "groups_not_consolidated": 0,
+    "issues": 2,
+    "by_severity": {
+      "S1": 0,
+      "S2": 1,
+      "S3": 1
+    },
+    "submitted": false
+  },
+  "issues": [
+    {
+      "issue_id": "issue_001",
+      "category": "Potholes",
+      "severity": "S2",
+      "severity_label": "Serious",
+      "short_desc": "Large pothole in the nearside wheel track",
+      "explanation": "One pothole roughly 40 cm across in the nearside wheel track, seen in three frames as the vehicle approaches and passes it. The first frame graded it lower because it was distant. Ragged edges and loose aggregate suggest it is getting worse. Estimated 30 to 40 mm deep. A driver would move position to avoid it.",
+      "defect_types": [
+        "pothole"
+      ],
+      "latitude": 54.50075,
+      "longitude": 2.10015,
+      "representative_frames": [
+        "frame_000003.png"
+      ],
+      "all_frames": [
+        "frame_000002.png",
+        "frame_000003.png",
+        "frame_000004.png"
+      ],
+      "approximate_length_metres": null,
+      "review_note": "",
+      "fixmystreet_url": "https://www.fixmystreet.com/report/new?latitude=54.50075&longitude=2.10015"
+    },
+    {
+      "issue_id": "issue_002",
+      "category": "Roads/highways",
+      "severity": "S3",
+      "severity_label": "Moderate",
+      "short_desc": "Road edge breaking away on the nearside",
+      "explanation": "Nearside edge of the carriageway breaking away over roughly 5 m, with the surface crumbling into the verge. Not yet affecting the wheel track. Stable-looking but likely to worsen. Cyclists would need to move out from the edge.",
+      "defect_types": [
+        "edge_deterioration"
+      ],
+      "latitude": 54.50175,
+      "longitude": 2.10035,
+      "representative_frames": [
+        "frame_000007.png"
+      ],
+      "all_frames": [
+        "frame_000007.png"
+      ],
+      "approximate_length_metres": null,
+      "review_note": "",
+      "fixmystreet_url": "https://www.fixmystreet.com/report/new?latitude=54.50175&longitude=2.10035"
+    }
+  ]
+}
